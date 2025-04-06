@@ -1,0 +1,63 @@
+Criado e desenvolvido por Rodrigo Henriques.
+
+How to Login 
+User: admin
+paswd: 1234
+
+Versão 0.1 
+01/04/2025 - 12:12]
+
+Criação do AuthFrame (JFrame) e da classe DatabaseManager.
+
+Design do AuthFrame basicamente concluído.
+
+Próximo passo: Criar a base de dados em SQLite.
+
+-------------------------------------------------------------------------------------------------------------------
+Versão 0.2
+[01/04/2025 - 20:57]
+
+Conexão com a base de dados estabelecida, mas ainda sem uma base definitiva (testado com uma temporária).
+
+[01/04/2025 - 21:47]
+
+Base de dados funcional.
+
+Criados vários JFrames:
+
+Menu: Permite verificar e registar utilizadores.
+
+Botão de Logout: Permite trocar de utilizador.
+
+ChangeLogs e Créditos adicionados.
+
+-------------------------------------------------------------------------------------------------------------------
+
+Versão 0.3 
+[01/04/2025 - 22:22]
+Criado ConsultarFrame, onde será possível visualizar, editar e apagar utilizadores registados.
+
+Design praticamente finalizado (50% concluído).
+
+Próxima etapa: Implementação da lógica de programação.
+
+-------------------------------------------------------------------------------------------------------------------
+
+Versão 1 
+[02/04/2025 - 19:23]
+Registo e armazenamento de utilizadores funcionando.
+
+Consulta, edição e exclusão de utilizadores implementadas.
+
+Melhorias no design e pequenas otimizações no código.
+
+-------------------------------------------------------------------------------------------------------------------
+
+Versão 1.0 
+[02/04/2025 - 22:20]
+Projeto concluído.
+
+Interface amigável e intuitiva.
+
+Adicionada funcionalidade de exportação de utilizadores.
+-------------------------------------------------------------------------------------------------------------------
